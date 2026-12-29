@@ -1,0 +1,15 @@
+# Fichiers IDE/autres logiciels
+.idea/
+.vscode/
+.vs/
+.obsidian/
+.vault/
+.trash/
+
+# Zensical
+.cache/
+site/
+
+# MAC
+.DS_Store
+
