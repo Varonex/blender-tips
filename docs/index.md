@@ -1,3 +1,8 @@
+---
+hide:
+  - navigation
+---
+
 # Blender Tips
 
 This page features a series of shortcuts and useful elements for blender. It is really a cheatsheet that won't detail much.

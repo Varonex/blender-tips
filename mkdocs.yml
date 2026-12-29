@@ -16,16 +16,16 @@ theme:
         # Thème clair.
         - media: "(prefer-color-scheme: light)"
           scheme: default
-          primary: green
-          accent: green
+          primary: orange
+          accent: orange
           toggle:
             icon: material/brightness-7
             name: Switch to dark theme
 
         - media: "(prefer-color-scheme: dark)"
           scheme: slate
-          primary: green
-          accent: green
+          primary: orange
+          accent: orange
           toggle:
             icon: material/brightness-4
             name: Switch to light theme
@@ -39,7 +39,6 @@ theme:
         - navigation.footer
 
         # Amélioration sommaire.
-        - toc.integrate
         - toc.follow
 
         # Blocs de code.
