@@ -121,7 +121,7 @@ This page features a series of shortcuts and useful elements for blender. It is 
 #### Transformations
 - `Alt + S` : Move along normals
 - `Alt + Shift + S` : To sphere
-- `Ctrl + Shift Alt + S` : Shear
+- `Ctrl + Alt + Shift + S` : Shear
 - `E` : Extrude
 - `Alt + E` : Extrusion menu
 
