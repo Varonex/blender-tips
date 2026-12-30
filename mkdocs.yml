@@ -86,7 +86,6 @@ markdown_extensions:
     # Params modules features.
     - toc:
         permalink: true
-        toc_depth: 3
 
 
 # Liaison CSS.
