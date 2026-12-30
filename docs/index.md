@@ -23,9 +23,7 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `[A]` : Hold A.
 - `A|B` : A or B.
 
-## Shortcuts
-
-### General purposes
+## General purposes
 
 - `T` : Toolbar
 - `N` : **Properties** ⭐
@@ -40,28 +38,28 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `Ctrl + Shift + Z` : **Redo** ⭐
 - `F9` : **Adjust last operation** ⭐
 
-#### Instantiations
+### Instantiations
 
 - `Shift + A` : **Add object/node** ⭐
 - `X`|`Delete` : **Delete** ⭐
 
-#### Duplications
+### Duplications
 
 - `Shift + D` : **Duplicate** ⭐
 - `Alt + D` : **Duplicate linked** ⭐
 
-#### Visibility
+### Visibility
 
 - `H` : **Hide** ⭐
 - `Alt + H` : **Unhide all** ⭐
 - `Alt + Z` : **Toggle xray** ⭐
 
-#### Annotate
+### Annotate
 
 - `D + LMB` : Draw
 - `D + RMB` : Erase
 
-### Navigation
+## Navigation
 
 - `Numpad /` : **Isolate** ⭐
 - `Numpad 0` : Camera
@@ -73,12 +71,12 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `+` : Zoom
 - `-` : Dezoom
 
-### Cursor
+## Cursor
 
 - `Shift + S` : **Open menu to relocate the cursor** ⭐
 - `Shift + RMB` : **Relocate cursor at desired position. Hold `[Ctrl]` if you want it to align to the grid** ⭐
 
-### Selections
+## Selections
 
 - `LMB` : **Select** ⭐
 - `A` : **Select all** ⭐
@@ -89,9 +87,9 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `[Ctrl + RMB] + Drag` : **Lasso select** ⭐
 - `Ctrl + I` : **Invert selection** ⭐
 
-### Transformations
+## Transformations
 
-#### Tools
+### Tools
 
 - `G` : **Move** ⭐
 - `R` : **Rotate** ⭐
@@ -105,45 +103,45 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `[Ctrl]` : **Snapping** ⭐
 - `[Shift]` : **Precision** ⭐
 
-#### Axes selection
+### Axes selection
 
 - `{X,Y,Z}` : **On global X,Y,Z axis** ⭐
   - `Repeat upper selection` : **Transformation applies on local axes (press twice to switch to local)** ⭐
 - `Shift + {X,Y,Z}` : **On all global axes except X,Y,Z** ⭐
   - `Repeat upper selection` : **Transformation applies on local axes (press twice to switch to local)** ⭐
 
-### Object mode
+## Object mode
 
 - `Tab` : **Switch to Edit mode** ⭐
 
-#### Parenting
+### Parenting
 
 - `Ctrl + P` : Set parent (last selected object becomes the parent of all previously selected ones)
 - `Alt + P` : Clear parent
 
-#### Clear transformations (:warning: Resets, does not apply !)
+### Clear transformations (:warning: Resets, does not apply !)
 
 - `Alt + G` : Position
 - `Alt + R` : Rotation
 - `Alt + S` : Scale
 
-#### Transformations applications
+### Transformations applications
 
 - `Ctrl + A` : **Applies the desired transformation (:warning: Always apply Scale before beveling, adding modifiers, or exporting to Godot !)** ⭐
 
-#### Joining
+### Joining
 
 - `Ctrl + J` : **Joins objects** ⭐
 
-### Edit mode
+## Edit mode
 
 - `Tab` : **Switch to Object mode** ⭐
 - `M` : **Merge menu** ⭐
 
-#### Instantiations
+### Instantiations
 - `Ctrl + X` : **Dissolve selected items** ⭐
 
-#### Selections
+### Selections
 
 - `1` : **Vertex** ⭐
 - `2` : **Edge** ⭐
@@ -162,7 +160,7 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `L` : **Select linked geometry** ⭐
 - `Ctrl + L` : Select linked menu
 
-#### Transformations
+### Transformations
 
 - `Alt + S` : **Move along normals** ⭐
 - `Alt + Shift + S` : **To sphere** ⭐
@@ -221,25 +219,25 @@ This page features a series of shortcuts and useful elements for blender. It is 
 
 - `P` : Separate geometry menu
 
-#### Menus - Features a lot of useful tools
+### Menus - Features a lot of useful tools
 
 - `Ctrl + V` : **Vertex menu** ⭐
 - `Ctrl + E` : **Edge menu (`Bridge Edge Loops`, `Mark Sharp`, `Mark Seam`, etc.)** ⭐
 - `Ctrl + F` : **Face menu** ⭐
 
-#### Faces
+### Faces
 
 - `F` : **Create face (or fill corner when one edge is selected)** ⭐
 - `Ctrl + T` : Triangulate
 - `Alt + J` : **Tris to quads** ⭐
 
-#### Normals
+### Normals
 
 - `Shift + N` : **Recalculate normals** ⭐
 - `Ctrl + Shift + N` : Recalculate inside normals
 - `Alt + N` : Normals menu (`Flip`, etc.)
 
-#### UV / Shading (Low Poly & Godot)
+### UV / Shading (Low Poly & Godot)
 
 - `U` : UV Mapping menu (Unwrap, Smart UV Project, Project from View)
 - `Ctrl + E` : `Mark Sharp` / `Clear Sharp` (crisp edges with Shade Smooth)
