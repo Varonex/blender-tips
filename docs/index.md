@@ -97,6 +97,8 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `Ctrl + M` : Mirror
 - `O` : **Toggle Proportional Editing** ⭐
 
+***
+
 - `[Ctrl]` : **Snapping** ⭐
 - `[Shift]` : **Precision** ⭐
 
@@ -144,11 +146,15 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `2` : **Edge** ⭐
 - `3` : **Face** ⭐
 
+***
+
 - `Alt + LMB` : **Select edge/face loop** ⭐
 - `Ctrl + Alt + LMB` : **Select edge/face neighboring ring** ⭐
 - `Ctrl + LMB` : **Select shortest path (between active and clicked element)** ⭐
 - `Shift + G` : Select similar menu
 - `Ctrl + (+)`|`Ctrl + (-)` : **Select more/less** ⭐
+
+***
 
 - `L` : **Select linked geometry** ⭐
 - `Ctrl + L` : Select linked menu
@@ -162,10 +168,14 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `E + RMB` : **Extrude to cursor** ⭐
 - `Alt + E` : **Extrusion menu** ⭐
 
+***
+
 - `I` : **Inset** ⭐
   - `I` : **On individual selection** ⭐
   - `O` : Outset
   - `Ctrl` : Move along normal
+
+***
 
 - `Ctrl + B` : **Bevel** ⭐
   - `MMB` : **Amount of detail** ⭐
@@ -176,15 +186,21 @@ This page features a series of shortcuts and useful elements for blender. It is 
   - `I` : Change inner mode (arc, sharp)
   - The associated menu is your best friend !
 
+***
+
 - `Ctrl + Shift + R` : Create supporting edges
 - `Ctrl + R` : **Create edge loop** ⭐
   - `MMB` : **Amount of loops** ⭐
   - `C`|`Alt` : **Clamping** ⭐
 
+***
+
 - `G, G` : **Edge slide (percentage based by default)** ⭐
   - `C`|`Alt` : **Clamping** ⭐
   - `E` : Toggles even mode, which would be suitable to maintain proper distances (not percentage based)
     - `F` : Changes the reference distance based on an edge, in __even__ mode
+
+***
 
 - `K` : **Knife tool** ⭐
   - `C` : **Cut through** ⭐
@@ -192,9 +208,13 @@ This page features a series of shortcuts and useful elements for blender. It is 
   - `S` : Show measures
   - `V` : Toggles xray
 
+***
+
 - `J` : Vertex connect path (cuts through existing faces, unlike `F`)
 - `V` : **Rip** ⭐
 - `Alt + V` : Rip fill
+
+***
 
 - `P` : Separate geometry menu
 
