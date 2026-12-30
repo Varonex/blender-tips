@@ -159,6 +159,7 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `Alt + Shift + S` : **To sphere** ⭐
 - `Ctrl + Alt + Shift + S` : **Shear** ⭐
 - `E` : **Extrude** ⭐
+- `E + RMB` : **Extrude to cursor** ⭐
 - `Alt + E` : **Extrusion menu** ⭐
 
 - `I` : **Inset** ⭐
