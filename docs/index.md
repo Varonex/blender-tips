@@ -38,6 +38,7 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `Ctrl + S` : **Save** ⭐
 - `Ctrl + Z` : **Undo** ⭐
 - `Ctrl + Shift + Z` : **Redo** ⭐
+- `F9` : **Adjust last operation** ⭐
 
 #### Instantiations
 
