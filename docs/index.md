@@ -72,8 +72,8 @@ This page features a series of shortcuts and useful elements for blender. It is 
 
 ### Cursor
 
-- `Shift + S` : Open menu to relocate the cursor
-- `Shift + RMB` : Relocate cursor at desired position. Hold `[Ctrl]` if you want it to align to the grid
+- `Shift + S` : **Open menu to relocate the cursor** ⭐
+- `Shift + RMB` : **Relocate cursor at desired position. Hold `[Ctrl]` if you want it to align to the grid** ⭐
 
 ### Selections
 
