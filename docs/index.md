@@ -9,6 +9,8 @@ This page features a series of shortcuts and useful elements for blender. It is 
 !!! tip "Plugins"
 	 - `Loop Tools` : Easy & fast clean loops.
 	 - `Bool Tool` : Better CSG tools.
+	 - `Extra Mesh Object` : More primitives.
+	 - `Extra Curve Object` : More curve types.
 
 ## Legend
 
