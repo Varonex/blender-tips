@@ -18,8 +18,8 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `A + B` : Combo of A & B
 - `{A, B}` : Tuple of possible keys. Use A, B or A + B (= every combinations).
 - `A` : Press A
-  - `B` : Then in the same mode, press B.
-  - `C` : Instead of pressing B (upper line), you can also press C for something else.
+    - `B` : Then in the same mode, press B.
+    - `C` : Instead of pressing B (upper line), you can also press C for something else.
 - `[A]` : Hold A.
 - `A|B` : A or B.
 
@@ -65,7 +65,7 @@ This page features a series of shortcuts and useful elements for blender. It is 
 - `Numpad 0` : Camera
 - `Numpad .` : Focus
 - `Numpad {1, 3, 7}` : **Front / Right / Top view** ⭐
-  - `Ctrl + Numpad {1, 3, 7}` : Opposite views (Back / Left / Bottom)
+    - `Ctrl + Numpad {1, 3, 7}` : Opposite views (Back / Left / Bottom)
 - `Numpad 5` : **Toggle Perspective / Orthographic** ⭐
 - `~` (or `²` on AZERTY) : View pie menu
 - `+` : Zoom
@@ -93,7 +93,7 @@ This page features a series of shortcuts and useful elements for blender. It is 
 
 - `G` : **Move** ⭐
 - `R` : **Rotate** ⭐
-  - `R` : Trackball
+    - `R` : Trackball
 - `S` : **Scale** ⭐
 - `Ctrl + M` : Mirror
 - `O` : **Toggle Proportional Editing** ⭐
@@ -106,9 +106,9 @@ This page features a series of shortcuts and useful elements for blender. It is 
 ### Axes selection
 
 - `{X,Y,Z}` : **On global X,Y,Z axis** ⭐
-  - `Repeat upper selection` : **Transformation applies on local axes (press twice to switch to local)** ⭐
+    - `Repeat upper selection` : **Transformation applies on local axes (press twice to switch to local)** ⭐
 - `Shift + {X,Y,Z}` : **On all global axes except X,Y,Z** ⭐
-  - `Repeat upper selection` : **Transformation applies on local axes (press twice to switch to local)** ⭐
+    - `Repeat upper selection` : **Transformation applies on local axes (press twice to switch to local)** ⭐
 
 ## Object mode
 
@@ -172,42 +172,42 @@ This page features a series of shortcuts and useful elements for blender. It is 
 ***
 
 - `I` : **Inset** ⭐
-  - `I` : **On individual selection** ⭐
-  - `O` : Outset
-  - `Ctrl` : Move along normal
+    - `I` : **On individual selection** ⭐
+    - `O` : Outset
+    - `Ctrl` : Move along normal
 
 ***
 
 - `Ctrl + B` : **Bevel** ⭐
-  - `MMB` : **Amount of detail** ⭐
-  - `V` : **Vertices (or `Ctrl + Shift + B`)** ⭐
-  - `P` : Profiles
-  - `C` : **Toggle clamping** ⭐
-  - `O` : Change outer mode (arc, patch, sharp)
-  - `I` : Change inner mode (arc, sharp)
-  - The associated menu is your best friend !
+    - `MMB` : **Amount of detail** ⭐
+    - `V` : **Vertices (or `Ctrl + Shift + B`)** ⭐
+    - `P` : Profiles
+    - `C` : **Toggle clamping** ⭐
+    - `O` : Change outer mode (arc, patch, sharp)
+    - `I` : Change inner mode (arc, sharp)
+    - The associated menu is your best friend !
 
 ***
 
 - `Ctrl + Shift + R` : Create supporting edges
 - `Ctrl + R` : **Create edge loop** ⭐
-  - `MMB` : **Amount of loops** ⭐
-  - `C`|`Alt` : **Clamping** ⭐
+    - `MMB` : **Amount of loops** ⭐
+    - `C`|`Alt` : **Clamping** ⭐
 
 ***
 
 - `G, G` : **Edge slide (percentage based by default)** ⭐
-  - `C`|`Alt` : **Clamping** ⭐
-  - `E` : Toggles even mode, which would be suitable to maintain proper distances (not percentage based)
-    - `F` : Changes the reference distance based on an edge, in __even__ mode
+    - `C`|`Alt` : **Clamping** ⭐
+    - `E` : Toggles even mode, which would be suitable to maintain proper distances (not percentage based)
+        - `F` : Changes the reference distance based on an edge, in __even__ mode
 
 ***
 
 - `K` : **Knife tool** ⭐
-  - `C` : **Cut through** ⭐
-  - `A` : Angles constraints
-  - `S` : Show measures
-  - `V` : Toggles xray
+    - `C` : **Cut through** ⭐
+    - `A` : Angles constraints
+    - `S` : Show measures
+    - `V` : Toggles xray
 
 ***
 
